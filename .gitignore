@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x86/
+x64/
+
+# Shared intermediate output used by these projects
+_Obj/
+
+# NuGet packages restored from packages.config
+packages/
+*.nupkg
+
+# Test results
+TestResults/
+*.trx
+
+# ReSharper / IDE
+_ReSharper*/
+*.DotSettings.user
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+Thumbs.db
+Desktop.ini
